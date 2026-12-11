@@ -10,7 +10,6 @@ I build **fail-closed GPU infrastructure, data pipelines, and verification harne
 - **[Forger](https://github.com/aungminnkhant94/Forger)** — Open-source headless bookmark-to-knowledge pipeline (Python, SQLite, Playwright, Next.js/TypeScript) with zero-API-key agent orchestration (`204/204` pytest passing).
 - **[psma-pet-ct-segmentation-nnunet](https://github.com/aungminnkhant94/psma-pet-ct-segmentation-nnunet)** — Top-5 Best-Paper FYP: multi-GPU Docker 3D U-Net / nnU-Net v2 pipeline for volumetric PET/CT and SPECT/CT segmentation (5-fold CV, MONAI, ITK-SNAP).
 - **[rollostake](https://github.com/aungminnkhant94/rollostake)** — Audited Dixon-Coles probability modeling & SQLite settlement ledger across 14 leagues with backtesting and context-evidence gates.
-- **Distribution-Shift Evaluation (UM MSc, CISC7201)** — Ranked `3 / 291` (`F1 99.999925`, `+485` detections, `0` FP) on Project 01; diagnosed `60/820` shifted-pool misses on Lotus Arena via unlabeled distribution checks (`F1 96.20 → 100.00`).
 
 ## Toolbox
 
